@@ -6,7 +6,7 @@ Um joguinho web *cozy* em pixel art sobre uma família de três pessoas (o Pai, 
 
 ## Como jogar
 
-1. Abra o arquivo `realizando-minha-viagem-dos-sonhos.html` em qualquer navegador moderno (Chrome, Edge, Firefox ou Safari). Não precisa instalar nada nem estar conectado à internet.
+1. Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox ou Safari). Não precisa instalar nada nem estar conectado à internet.
 2. Clique em **Começar Aventura**.
 3. Siga as 4 fases abaixo.
 
@@ -70,4 +70,4 @@ A qualquer momento, o botão **Recomeçar / Escolher Outro Destino** leva de vol
 
 ## Créditos
 
-- **Criação e direção:** Yasmin Antonela
+- **Criação e direção:** Yasmin Antonela <3
